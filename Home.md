@@ -1,4 +1,5 @@
-![Harry Styles](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAs_It_Was&psig=AOvVaw3loZe7zEoT4QrcJVTCVsUG&ust=1652845647508000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCOiHuP_P5fcCFQAAAAAdAAAAABAD)Welcome to the CCS2700 wiki!
+Welcome to the CCS2700 wiki!
+![Harry Styles](https://en.wikipedia.org/wiki/As_It_Was)
 
 # **# As It Was Lyrics**
 
