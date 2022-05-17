@@ -1,7 +1,5 @@
 Welcome to the CCS2700 wiki!
 
-![tay](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.imdb.com%2Fname%2Fnm2357847%2F&psig=AOvVaw0iDJbVzliXqCh9M-EYa8Vy&ust=1652858967873000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCJCB882B5vcCFQAAAAAdAAAAABAD)
-
 
 ![harry](https://t2.genius.com/unsafe/181x181/https%3A%2F%2Fimages.genius.com%2Fef53336483937c1c94e7af2d4d7c4e85.1000x1000x1.jpg)
 
