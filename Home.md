@@ -1,5 +1,5 @@
 Welcome to the CCS2700 wiki!
-![Harry Styles](https://www.google.com/search?q=as+it+was+harry+styles&tbm=isch&ved=2ahUKEwjprM240OX3AhUThZQKHdYcCuEQ2-cCegQIABAA&oq=as+it+was+harry+styles&gs_lcp=CgNpbWcQAzIECAAQGDIECAAQGDIECAAQGDIECAAQGDIECAAQGDIECAAQGDIECAAQGDIECAAQGDIECAAQGDIECAAQGDoGCAAQChAYULAFWPERYJ8TaABwAHgAgAG7AYgBsAWSAQM2LjGYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=SBuDYunoL5OK0gTWuaiIDg&bih=739&biw=798&rlz=1C1SQJL_enPH976PH976#imgrc=9OHyNS999QHdqM)
+![harry](https://t2.genius.com/unsafe/181x181/https%3A%2F%2Fimages.genius.com%2Fef53336483937c1c94e7af2d4d7c4e85.1000x1000x1.jpg)
 
 # **# As It Was Lyrics**
 
