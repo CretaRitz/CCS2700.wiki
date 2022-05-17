@@ -2,7 +2,6 @@ Welcome to the CCS2700 wiki!
 
 # **# As It Was Lyrics**
 
-As It Was Lyrics
 _**[Intro]**_
 _**Come on, Harry, we wanna say goodnight to you**_
 
